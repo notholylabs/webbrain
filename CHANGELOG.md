@@ -4,6 +4,11 @@ All notable changes to WebBrain are documented in this file.
 
 This changelog was generated from the repository Git history and release tags. Versions without a Git tag are inferred from version-bump commits and the current `package.json` / browser manifest versions.
 
+## [Unreleased]
+
+### Changed
+- The **NotHoly** provider card now defaults to `notholy-vector` and suggests `notholy-vector-1214`. `notholy-wisp` is deprecated in NotHoly's model list and is no longer suggested. A saved model selection is not changed. Chrome and Firefox.
+
 ## [51.1.0] - 2026-12-15
 
 ### Added
